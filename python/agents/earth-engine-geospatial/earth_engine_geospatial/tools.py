@@ -79,7 +79,7 @@ def get_annual_change_dictionary(geometry: ee.Geometry) -> ee.Dictionary:
     """Gets a dictionary of annual change areas within a given geometry.
 
     This function calculates the total area (in square meters) for each year
-    (from 2018 to 2024) where significant land cover change was detected within
+    (from 2018 to 2025) where significant land cover change was detected within
     the specified Earth Engine geometry.
 
     Args:
