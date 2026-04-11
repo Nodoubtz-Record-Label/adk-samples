@@ -99,7 +99,7 @@ def get_annual_change_dictionary(geometry: ee.Geometry) -> ee.Dictionary:
 
 
 @retry_async.AsyncRetry(deadline=60)
-async def get_2017_2025_annual_changes(
+async def get_2018_2025_annual_changes(
     geojson: str,
 ) -> dict[str, Any]:
     """Gets a dictionary of annual change areas within a given GeoJSON geometry.
